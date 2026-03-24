@@ -1,7 +1,7 @@
 # Kenya Flood Risk & Socio-Economic Impact Analysis 🇰🇪🌊
 
 ## Project Overview
-As a former intern at **NEMA**, I observed the devastating impact of seasonal flooding in Kenya. This project integrates **Environmental Science** with **Data Science** to identify high-risk flood zones and quantify the population at risk using satellite data and Machine Learning.
+I have observed the devastating impact of seasonal flooding in Kenya. This project integrates **Environmental Science** with **Data Science** to identify high-risk flood zones and quantify the population at risk using satellite data and Machine Learning.
 
 ## The Data Stack
 - **Rainfall:** CHIRPS (Climate Hazards Group InfraRed Precipitation with Station data).
